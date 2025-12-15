@@ -22,4 +22,17 @@ It allows users to create, view, edit, delete, and manage todos with image uploa
 2) npm install (to install all the dependencies).
 3) npm run dev (to run the application)
 
+# SCREENSHORTS
+
+1)Create Todo
+<img width="1482" height="682" alt="Create_Todo" src="https://github.com/user-attachments/assets/9c9cd0c0-e9b0-4323-aad1-885d3fbdf7d5" />
+
+2)Todo List
+<img width="1466" height="622" alt="Todo_List" src="https://github.com/user-attachments/assets/129db82c-2f11-4346-bcb5-588d6ae210f7" />
+
+3)Edit Todo
+<img width="1455" height="811" alt="Edit_Todo" src="https://github.com/user-attachments/assets/4cf89cb0-4ff9-4d4f-8b59-72b78b6c25d3" />
+
+
+
 
